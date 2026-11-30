@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[node name="Pipe" type="Node2D"]
+
+
+[node name="Upper" type="Node2D" parent="."]
+position = Vector2(0, 0)
+
+[node name="Outline" type="Polygon2D" parent="Upper"]
+polygon = PackedVector2Array(0, 0, 76, 0, 76, 230, 0, 230)
+color = Color(0.14118, 0.36078, 0.31373, 1)
+
+[node name="Body" type="Polygon2D" parent="Upper"]
+polygon = PackedVector2Array(4, 0, 72, 0, 72, 230, 4, 230)
+color = Color(0.45882, 0.74118, 0.34902, 1)
+
+[node name="Highlight" type="Polygon2D" parent="Upper"]
+polygon = PackedVector2Array(10, 0, 22, 0, 22, 230, 10, 230)
+color = Color(0.7098, 0.87451, 0.47059, 1)
+
+[node name="Shade" type="Polygon2D" parent="Upper"]
+polygon = PackedVector2Array(61, 0, 71, 0, 71, 230, 61, 230)
+color = Color(0.30196, 0.58431, 0.30588, 1)
+
+[node name="Lip" type="Node2D" parent="Upper"]
+position = Vector2(0, 205)
+
+[node name="Outline" type="Polygon2D" parent="Upper/Lip"]
+polygon = PackedVector2Array(-5, 0, 81, 0, 81, 25, -5, 25)
+color = Color(0.14118, 0.36078, 0.31373, 1)
+
+[node name="Face" type="Polygon2D" parent="Upper/Lip"]
+polygon = PackedVector2Array(-1, 4, 77, 4, 77, 21, -1, 21)
+color = Color(0.56863, 0.80784, 0.38431, 1)
+
+[node name="Lower" type="Node2D" parent="."]
+position = Vector2(0, 428)
+
+[node name="Outline" type="Polygon2D" parent="Lower"]
+polygon = PackedVector2Array(0, 0, 76, 0, 76, 268, 0, 268)
+color = Color(0.14118, 0.36078, 0.31373, 1)
+
+[node name="Body" type="Polygon2D" parent="Lower"]
+polygon = PackedVector2Array(4, 0, 72, 0, 72, 268, 4, 268)
+color = Color(0.45882, 0.74118, 0.34902, 1)
+
+[node name="Highlight" type="Polygon2D" parent="Lower"]
+polygon = PackedVector2Array(10, 0, 22, 0, 22, 268, 10, 268)
+color = Color(0.7098, 0.87451, 0.47059, 1)
+
+[node name="Shade" type="Polygon2D" parent="Lower"]
+polygon = PackedVector2Array(61, 0, 71, 0, 71, 268, 61, 268)
+color = Color(0.30196, 0.58431, 0.30588, 1)
+
+[node name="Lip" type="Node2D" parent="Lower"]
+position = Vector2(0, 0)
+
+[node name="Outline" type="Polygon2D" parent="Lower/Lip"]
+polygon = PackedVector2Array(-5, 0, 81, 0, 81, 25, -5, 25)
+color = Color(0.14118, 0.36078, 0.31373, 1)
+
+[node name="Face" type="Polygon2D" parent="Lower/Lip"]
+polygon = PackedVector2Array(-1, 4, 77, 4, 77, 21, -1, 21)
+color = Color(0.56863, 0.80784, 0.38431, 1)

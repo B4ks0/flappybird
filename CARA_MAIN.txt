@@ -1,0 +1,24 @@
+FLAPPYBIRD — GODOT
+
+Buka project.godot di aplikasi Godot Android, lalu tekan tombol Run Project (ikon segitiga).
+Tekan MULAI MAIN. Sentuh layar agar burung mengepak. Lewati celah pipa.
+Setiap pipa memberi satu poin. Menabrak pipa, langit, atau tanah mengakhiri permainan.
+Tekan MAIN LAGI untuk mengulang. Rekor tersimpan otomatis di user://flappybird.cfg.
+Pada komputer: klik kiri, tombol Spasi, atau panah atas.
+
+Proyek memakai layar portrait 480 x 800 dan renderer GL Compatibility.
+Gambar dibuat langsung oleh skrip, tanpa aset tambahan.
+File utama: scenes/main.tscn dan scripts/main.gd.
+Konfigurasi sebelumnya tersimpan dalam project.godot.backup.
+
+Untuk membuat APK diperlukan Android export template dan Android export preset
+melalui menu Export pada Godot. Proyek ini belum berisi APK.
+
+MELIHAT ELEMEN DI EDITOR 2D
+Buka scenes/main.tscn dari panel FileSystem, lalu pilih tab 2D.
+Scene Tree berisi Background, Pipes, Bird, Ground, dan UI.
+Pipes/PreviewPipe adalah contoh pipa yang terlihat saat mengedit.
+Saat game berjalan, contoh itu disembunyikan dan pipa dibuat dari scenes/pipe.tscn.
+Buka scenes/pipe.tscn untuk mengedit bentuk pipa.
+Semua gambar memakai node Polygon2D; tidak perlu menjalankan skrip untuk melihatnya.
+Versi sebelum perubahan tersimpan di before-editor-nodes.zip.
